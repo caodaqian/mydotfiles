@@ -4,6 +4,7 @@
 local options = {
 	-- basic config
 	autochdir = true,
+	autoread = true,
 	backup = false, -- no backup file
 	clipboard = "unnamedplus", -- use system clipboard
 	cmdheight = 1, -- keep status bar position close to bottom

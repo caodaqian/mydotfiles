@@ -1,5 +1,7 @@
 #!/usr/bin/env zsh
 
+set -x
+
 source "${HOME}/.zshrc"
 
 brew update
