@@ -47,13 +47,10 @@ function brew_install() {
 
 function link_install() {
 	local omniwm_config="$WORKDIR/config/omniwm"
+	local omniwm_template="$omniwm_config/settings-local.example.luau"
 	local omniwm_local="$omniwm_config/settings-local.luau"
-	if [[ -f "$omniwm_config/settings.luau" && ! -e "$omniwm_local" && ! -L "$omniwm_local" ]]; then
-		# Seed the module before linking the shared OmniWM settings.
-		(
-			set -C
-			printf 'return function() end\n' > "$omniwm_local"
-		)
+	if [[ -f "$omniwm_template" && ! -e "$omniwm_local" && ! -L "$omniwm_local" ]]; then
+		cp -n "$omniwm_template" "$omniwm_local"
 	fi
 
 	mkdir -p "${HOME}/.config"
