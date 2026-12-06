@@ -1,116 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "doc-coauthoring": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/anthropics/skills.git",
-      "skillPath": "skills/doc-coauthoring/SKILL.md",
-      "skillFolderHash": "d9df960e61fe2bafe9183e37de6f9f6b73b74087",
-      "pluginName": "example-skills",
-      "installedAt": "2026-04-06T08:15:03.092Z",
-      "updatedAt": "2026-11-03T13:26:15.686Z"
-    },
-    "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
-      "installedAt": "2026-04-06T08:15:15.537Z",
-      "updatedAt": "2026-07-12T15:18:24.380Z"
-    },
-    "brainstorming": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "skillPath": "skills/brainstorming/SKILL.md",
-      "skillFolderHash": "ebd5b1afb600976b12a4c07fedd9c408c1e82f97",
-      "installedAt": "2026-04-06T08:21:52.343Z",
-      "updatedAt": "2026-11-07T18:13:06.116Z"
-    },
-    "systematic-debugging": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "skillPath": "skills/systematic-debugging/SKILL.md",
-      "skillFolderHash": "774f23e27e35cb0a89ede39156e7b079fbb84190",
-      "installedAt": "2026-04-06T08:21:56.297Z",
-      "updatedAt": "2026-11-07T18:13:06.157Z"
-    },
-    "test-driven-development": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "skillPath": "skills/test-driven-development/SKILL.md",
-      "skillFolderHash": "847144cf0824095922c0d4875648b9fa74877e1a",
-      "installedAt": "2026-04-06T08:21:58.382Z",
-      "updatedAt": "2026-09-19T16:28:23.989Z"
-    },
-    "verification-before-completion": {
-      "source": "obra/superpowers",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "skillPath": "skills/verification-before-completion/SKILL.md",
-      "skillFolderHash": "a4cb0b69aaefeab540947a7f1642bdaad810e37a",
-      "installedAt": "2026-04-06T08:22:01.211Z",
-      "updatedAt": "2026-07-29T16:45:39.042Z"
-    },
-    "data-analysis": {
-      "source": "claude-office-skills/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
-      "skillPath": "data-analysis/SKILL.md",
-      "skillFolderHash": "92c68c1621fd29332f4c42f18e106dd2bafc1ce1",
-      "installedAt": "2026-04-06T14:46:34.385Z",
-      "updatedAt": "2026-04-07T17:21:31.527Z"
-    },
-    "web-design-guidelines": {
-      "source": "vercel-labs/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
-      "skillPath": "skills/web-design-guidelines/SKILL.md",
-      "skillFolderHash": "3116f3e62dbd02b44a598b1aa690d2a8938e8f89",
-      "installedAt": "2026-06-30T17:16:33.350Z",
-      "updatedAt": "2026-06-30T17:16:33.350Z"
-    },
-    "frontend-design": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/anthropics/skills.git",
-      "skillPath": "skills/frontend-design/SKILL.md",
-      "skillFolderHash": "d79e2a5bb4df4a386c2adcdd9ab8709bba28c3f6",
-      "installedAt": "2026-07-05T10:43:21.918Z",
-      "updatedAt": "2026-09-08T16:59:14.335Z"
-    },
-    "create-technical-spike": {
-      "source": "github/awesome-copilot",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/github/awesome-copilot.git",
-      "skillPath": "skills/create-technical-spike/SKILL.md",
-      "skillFolderHash": "65f850071712386064b40c0bddef0e06c922604d",
-      "installedAt": "2026-07-06T18:25:15.917Z",
-      "updatedAt": "2026-07-06T18:25:15.917Z"
-    },
-    "code-simplifier": {
-      "source": "pproenca/dot-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/pproenca/dot-skills.git",
-      "skillPath": "skills/.curated/code-simplifier/SKILL.md",
-      "skillFolderHash": "3cfb1fcf0d73f2e6fa95d33f0dd012274f2cae6b",
-      "installedAt": "2026-07-07T15:19:39.691Z",
-      "updatedAt": "2026-07-07T15:19:39.691Z"
-    },
-    "archify": {
-      "source": "tt-a1i/archify",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/tt-a1i/archify.git",
-      "skillPath": "archify/SKILL.md",
-      "skillFolderHash": "03645a096811664da641153a4a42e862c4a6bc62",
-      "installedAt": "2026-10-20T17:10:51.650Z",
-      "updatedAt": "2026-11-13T18:21:26.948Z"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -131,5 +19,119 @@
     "qwen-code",
     "trae",
     "kilo"
-  ]
+  ],
+  "skills": {
+    "archify": {
+      "commit": "e13dad82909f5eb2a924411b6a4085ffa2fd5938",
+      "installedAt": "2026-10-20T17:10:51.650Z",
+      "skillFolderHash": "daf4c4b8f234956f3fe267b5063780040e1e1c00",
+      "skillPath": "archify/SKILL.md",
+      "source": "tt-a1i/archify",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/tt-a1i/archify.git",
+      "updatedAt": "2026-12-06T15:55:56.946Z"
+    },
+    "brainstorming": {
+      "installedAt": "2026-04-06T08:21:52.343Z",
+      "skillFolderHash": "ebd5b1afb600976b12a4c07fedd9c408c1e82f97",
+      "skillPath": "skills/brainstorming/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "updatedAt": "2026-11-07T18:13:06.116Z"
+    },
+    "code-simplifier": {
+      "installedAt": "2026-07-07T15:19:39.691Z",
+      "skillFolderHash": "3cfb1fcf0d73f2e6fa95d33f0dd012274f2cae6b",
+      "skillPath": "skills/.curated/code-simplifier/SKILL.md",
+      "source": "pproenca/dot-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/pproenca/dot-skills.git",
+      "updatedAt": "2026-07-07T15:19:39.691Z"
+    },
+    "create-technical-spike": {
+      "installedAt": "2026-07-06T18:25:15.917Z",
+      "skillFolderHash": "65f850071712386064b40c0bddef0e06c922604d",
+      "skillPath": "skills/create-technical-spike/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/awesome-copilot.git",
+      "updatedAt": "2026-07-06T18:25:15.917Z"
+    },
+    "data-analysis": {
+      "installedAt": "2026-04-06T14:46:34.385Z",
+      "skillFolderHash": "92c68c1621fd29332f4c42f18e106dd2bafc1ce1",
+      "skillPath": "data-analysis/SKILL.md",
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/claude-office-skills/skills.git",
+      "updatedAt": "2026-04-07T17:21:31.527Z"
+    },
+    "doc-coauthoring": {
+      "installedAt": "2026-04-06T08:15:03.092Z",
+      "pluginName": "example-skills",
+      "skillFolderHash": "d9df960e61fe2bafe9183e37de6f9f6b73b74087",
+      "skillPath": "skills/doc-coauthoring/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-11-03T13:26:15.686Z"
+    },
+    "find-skills": {
+      "installedAt": "2026-04-06T08:15:15.537Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-07-12T15:18:24.380Z"
+    },
+    "frontend-design": {
+      "installedAt": "2026-07-05T10:43:21.918Z",
+      "skillFolderHash": "d79e2a5bb4df4a386c2adcdd9ab8709bba28c3f6",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-09-08T16:59:14.335Z"
+    },
+    "systematic-debugging": {
+      "installedAt": "2026-04-06T08:21:56.297Z",
+      "skillFolderHash": "774f23e27e35cb0a89ede39156e7b079fbb84190",
+      "skillPath": "skills/systematic-debugging/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "updatedAt": "2026-11-07T18:13:06.157Z"
+    },
+    "test-driven-development": {
+      "installedAt": "2026-04-06T08:21:58.382Z",
+      "skillFolderHash": "847144cf0824095922c0d4875648b9fa74877e1a",
+      "skillPath": "skills/test-driven-development/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "updatedAt": "2026-09-19T16:28:23.989Z"
+    },
+    "verification-before-completion": {
+      "installedAt": "2026-04-06T08:22:01.211Z",
+      "skillFolderHash": "a4cb0b69aaefeab540947a7f1642bdaad810e37a",
+      "skillPath": "skills/verification-before-completion/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "updatedAt": "2026-07-29T16:45:39.042Z"
+    },
+    "web-design-guidelines": {
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "installedAt": "2026-06-30T17:16:33.350Z",
+      "skillFolderHash": "8ff770c9b25b9fdb5a97503fc98d86b723813031",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
+      "updatedAt": "2026-11-26T18:55:55.154Z"
+    }
+  },
+  "version": 3
 }

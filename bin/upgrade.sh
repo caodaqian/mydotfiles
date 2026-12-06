@@ -1,8 +1,8 @@
 #!/usr/bin/env zsh
 
-set -x
-
 source "${HOME}/.zshrc"
+
+set -x
 
 brew update
 brew upgrade

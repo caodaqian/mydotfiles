@@ -28,6 +28,7 @@ config/kilo/*
 
 config/omniwm/*
 !config/omniwm/settings.toml
+!config/omniwm/settings.luau
 
 config/herdr/*
 !config/herdr/config.toml

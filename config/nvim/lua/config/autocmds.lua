@@ -48,3 +48,31 @@ vim.api.nvim_create_autocmd("FileType", {
 		vim.opt_local.spell = false
 	end,
 })
+
+-- agent 更改后自动检测更新
+local group = vim.api.nvim_create_augroup("AgentFileSync", { clear = true })
+
+vim.api.nvim_create_autocmd({
+	"FocusGained",
+	"BufEnter",
+	"CursorHold",
+	"TermLeave",
+}, {
+	group = group,
+	callback = function()
+		local buf = vim.api.nvim_get_current_buf()
+
+		-- 只检查普通文件
+		if vim.bo[buf].buftype ~= "" then
+			return
+		end
+
+		-- 本地有未保存修改时，不自动覆盖
+		if vim.bo[buf].modified then
+			return
+		end
+
+		-- 检查磁盘变化并自动更新当前 Buffer
+		vim.cmd("checktime " .. buf)
+	end,
+})
