@@ -27,9 +27,8 @@ config/kilo/*
 !config/kilo/kilo.jsonc
 
 config/omniwm/*
-!config/omniwm/settings.toml
-!config/omniwm/settings.luau
-!config/omniwm/settings-local.example.luau
+!config/omniwm/settings-shared.luau
+!config/omniwm/settings.example.luau
 
 config/herdr/*
 !config/herdr/config.toml

@@ -1,9 +1,9 @@
 #!/usr/bin/env zsh
 
-WORKDIR=$(dirname $(dirname $(readlink -f "$0")))
+WORKDIR="${0:A:h:h}"
 SUB_MODULE="$1"
 set -eu
-source ${WORKDIR}/bin/common.sh
+source "${WORKDIR}/bin/common.sh"
 info "workdir is $WORKDIR, sub_module is $SUB_MODULE"
 
 function main() {
@@ -45,17 +45,33 @@ function brew_install() {
 	fi
 }
 
-function link_install() {
-	local omniwm_config="$WORKDIR/config/omniwm"
-	local omniwm_template="$omniwm_config/settings-local.example.luau"
-	local omniwm_local="$omniwm_config/settings-local.luau"
-	if [[ -f "$omniwm_template" && ! -e "$omniwm_local" && ! -L "$omniwm_local" ]]; then
-		cp -n "$omniwm_template" "$omniwm_local"
+function link_omniwm_config() {
+	local config="$WORKDIR/config/omniwm"
+	local target="$HOME/.config/omniwm"
+	local settings="$config/settings.luau"
+
+	# Preserve independent configurations and dangling symlinks.
+	if [[ ( -e "$target" || -L "$target" ) && ! "$target" -ef "$config" ]]; then
+		warn "skip existing $target"
+		return 0
 	fi
 
+	if [[ ! -e "$settings" && ! -L "$settings" ]]; then
+		cp -n "$config/settings.example.luau" "$settings"
+	fi
+	if [[ ! -e "$target" && ! -L "$target" ]]; then
+		ln -sv "$config" "$target"
+	fi
+}
+
+function link_install() {
 	mkdir -p "${HOME}/.config"
 	for dir in "${WORKDIR}/config"/*; do
 		dir=$(basename "$dir")
+		if [[ "$dir" == omniwm ]]; then
+			link_omniwm_config
+			continue
+		fi
 		if [ -d "${WORKDIR}/config/${dir}" -a ! -L "${HOME}/.config/${dir}" ]; then
 			ln -svF "${WORKDIR}/config/${dir}" "${HOME}/.config/${dir}"
 			if [ $? -eq 0 ];then
